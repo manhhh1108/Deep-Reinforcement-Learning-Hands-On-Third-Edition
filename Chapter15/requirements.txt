@@ -1,3 +1,0 @@
-pybullet==3.2.6
-gym==0.25.1
-numpy<2
